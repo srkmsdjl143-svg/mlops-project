@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python src/preprocess.py
+    deps:
+    - path: data/raw/loan_data.csv
+      hash: md5
+      md5: 8802d4ad39696ddd5e6f15663c8475e4
+      size: 134
+    - path: src/preprocess.py
+      hash: md5
+      md5: 7e6e9ba6277c1977b66d57c201ee93e8
+      size: 688
+    outs:
+    - path: data/processed/processed_data.csv
+      hash: md5
+      md5: 8802d4ad39696ddd5e6f15663c8475e4
+      size: 134

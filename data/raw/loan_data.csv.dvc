@@ -1,0 +1,5 @@
+outs:
+- md5: 8802d4ad39696ddd5e6f15663c8475e4
+  size: 134
+  hash: md5
+  path: loan_data.csv
